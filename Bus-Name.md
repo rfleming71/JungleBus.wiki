@@ -1,0 +1,1 @@
+To support multiple instances of the bus on the same account, each bus can be named. This is done during the creation of each bus, ``` BusBuilder.Create("Development")...``` This will prefix the topic names and the input queues with the bus name.
