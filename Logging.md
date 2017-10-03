@@ -1,5 +1,5 @@
 # Common Logging
-Internally the bus is using Common.Logging for all it's logging operations. All logs are all of the form JungleBus.*. See http://netcommon.sourceforge.net/docs/2.0.0/reference/html/ch01.html for examples on how to hook up your logging library of choice into common logging.
+Internally the bus is using Common.Logging for all it's logging operations. All internal logs are all of the form JungleBus.*. See http://netcommon.sourceforge.net/docs/2.0.0/reference/html/ch01.html for examples on how to hook up your logging library of choice into common logging.
 
 # Message handler logging
 To support easier logging in the message handlers, a Common.Logging.ILog can be injected into the constructor and used to log the handler. Simply add ILog to your message handler constructor and use the logger are normal. The logger name is the full name of the message handler.
