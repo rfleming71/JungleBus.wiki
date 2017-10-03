@@ -1,3 +1,6 @@
+# Handlers
+Message handlers should throw an exception if the message should be reprocessed. If any handler for a given message throws an exception, the entire transaction is rolled back and processing is stop. Further message handlers for the error'ed message will not be run.
+
 # Transactions
 All messages are processed inside of a transaction scope. If a message handler throws an exception, the transaction is rollback, otherwise it is committed. All handlers must return successfully for the transaction to be committed. Any messages published in the handlers are only published once the transaction has been committed.
 
